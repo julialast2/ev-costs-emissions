@@ -508,8 +508,9 @@ with st.sidebar:
     st.markdown(' ')
     st.markdown(' ')
     st.write('To learn more about this tool, read [How This Tool Works](https://hub.utahcleanenergy.org/wp-content/uploads/2025/04/How-This-Tool-Works.pdf)')
-    st.write('Created By Adrian Martino')
-    st.write('Updated by Julia Last')
+    st.write('Created By Adrian Martino (2025)')
+    st.write('Updated by Julia Last (2026)')
+    st.write('Vehicle data is based off of 2023-2026 models')
 plot_cars(
     model_1=EV_dropdown, 
     model_2=ICEV_dropdown, 
