@@ -435,7 +435,7 @@ with st.sidebar:
     ICEV_dropdown = st.selectbox(
         label = '**Step 2:** Choose Your Gas Vehicle:',
         options = vehicles_df[vehicles_df['fuelType'] == 'Regular']['model'],
-        index = 32,
+        index =32,
         format_func = add_make_to_model
         )
     default_ev_msrp = float(vehicles_df[vehicles_df['model'] == EV_dropdown]['MSRP'].values[0])
